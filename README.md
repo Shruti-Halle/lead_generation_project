@@ -10,12 +10,19 @@ The workflow simulates a real-world business lead generation pipeline by process
 ## ✨ Features
 
 ✅ Automated lead data processing
+
 ✅ Structured company/organization dataset handling
+
 ✅ Professional email format generation
+
 ✅ Duplicate record removal
+
 ✅ Missing value handling and data cleaning
+
 ✅ Automated Excel & CSV report export
+
 ✅ Timestamp-based report generation
+
 ✅ Organized output folder creation
 
 ---
@@ -108,5 +115,7 @@ python main.py
 ## 👩‍💻 Author
 
 Shruti Halle
+---
+
 shrutihalle2@gmail.com
 https://www.linkedin.com/in/shruti-halle 
